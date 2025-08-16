@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="images/logowbckg.png">
+    <link rel="stylesheet" href="2.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rezervim - HaPiRri</title>
+  </head>
+  <body>
+     <a href="index.html" class="kthehu"><img src="images/back.png" alt=""> </a>
+    <p class="intro">Rezervo këtu</p>
+    <div class="fdelivery"><p>Free Delivery</p></div>
+    <div class="emaila addmore">
+      <form id="form">
+        <input type="text" placeholder="Emri" name="name" id="name" />
+
+        <input type="text" placeholder="Email" name="email" id="email" />
+        <input type="tel" placeholder="Numri kontaktues" name="numberp" id="numberp" required>
+
+        <input type="text" placeholder="Sa persona" name="message" id="message" />
+
+        <input type="submit" id="buttonsend" value="Rezervo" />
+      </form>
+    </div>
+
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+    ></script>
+
+    <script type="text/javascript">
+      emailjs.init("7Oo-gQXVMDQUcDAh_");
+    </script>
+    <script src="script2.js"></script>
+  </body>
+</html>

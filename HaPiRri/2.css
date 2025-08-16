@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap');
+:root {
+  --bg: #FFF2DF; /* ngjyra e prapavijës nga logo */
+  --text: #222222; /* tekst i errët */
+  --primary: #C96F4A; /* terrakotë - butona kryesorë */
+  --primary-hover: #A35734; /* terrakotë më e errët për hover */
+  --secondary: #D4A373; /* ari i butë - aksente */
+  --bodi:#FFF2DF;
+  --header:#C96F4A;
+}
+html{
+    overflow-x: hidden;
+}
+.addmore{
+    display:flex;
+    align-items: center;
+}
+body{
+    font-family: "Libertinus Sans", sans-serif;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+  font-weight: lighter;
+  font-style: normal;
+    overflow-x: hidden;
+    position: relative;
+    margin:0;
+    padding:0;
+    background-color: var(--bodi);
+    width:100%;
+    padding-top:30px;
+
+}
+.fdelivery{
+    height:75px;
+    width:300px;
+    border-radius: 8px;
+    background-color: var(--primary-hover);
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+    font-size: 30px;
+    color:var(--bodi);
+    transition: .2s linear;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.intro {
+    font-size: 20px;
+    font-style:italic;
+}
+.emaila{
+    height:60vh;
+    width:30%;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+    display: flex;
+    gap:40px;
+
+}
+.emaila input{
+    width:100%;
+    outline:none;
+    background-color: transparent;
+    height:50px;
+    color:var(--primary);
+    margin-top: 20px;
+    border:none;
+    border-bottom: 2px solid var(--primary);
+}
+.emaila input::placeholder{
+    color:var(--primary)
+}
+ #buttonsend{
+    width:100%;
+    height:50px;
+    display: flex;
+    align-items: center;
+    cursor:pointer;
+    justify-content: center;
+    font-size: 20px;
+    background-color: #222222;
+    transition: .2s linear;
+    color:white;
+    border:none;
+    border-radius: 5px;
+}
+#buttonsend:hover{
+    color:var(--text);
+    background-color: white;;
+}
+.kthehu{
+    position: absolute;
+    top:10px;
+    left:10px;
+}
+.kthehu img{
+    width:45px;
+    height:45px;
+}
+@media (max-width:860px){
+    .emaila{
+        width:80%;
+    }
+}
